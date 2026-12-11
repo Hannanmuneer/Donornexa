@@ -1,0 +1,1 @@
+export default function StatusBadge({value}){const key=String(value||"unknown").toLowerCase().replace(/[^a-z0-9]+/g,"-");return <span className={`statusBadge status-${key}`}>{value||"Unknown"}</span>}

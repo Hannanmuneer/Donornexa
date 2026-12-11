@@ -1,0 +1,326 @@
+
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: 21px;
+  min-width: 0;
+  color: #0b192c;
+}
+
+.headerActions {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.secondaryButton,
+.exportButton {
+  height: 38px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  padding: 0 13px;
+  border-radius: 8px;
+  font-size: 11px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.secondaryButton {
+  color: #475569;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+}
+
+.exportButton {
+  color: #ffffff;
+  background: #e63946;
+  border: 1px solid #e63946;
+}
+
+.secondaryButton:hover:not(:disabled) {
+  background: #f8fafc;
+}
+
+.exportButton:hover:not(:disabled) {
+  background: #c92f3b;
+}
+
+.secondaryButton:disabled,
+.exportButton:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.statsGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 15px;
+}
+
+.statCard {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 19px;
+  min-width: 0;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+}
+
+.statIcon {
+  width: 44px;
+  height: 44px;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  border-radius: 10px;
+}
+
+.red {
+  color: #e63946;
+  background: #fff1f2;
+}
+
+.blue {
+  color: #2563eb;
+  background: #eff6ff;
+}
+
+.green {
+  color: #059669;
+  background: #ecfdf5;
+}
+
+.statCard > div:last-child {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.statCard span {
+  color: #64748b;
+  font-size: 11px;
+  font-weight: 650;
+}
+
+.statCard strong {
+  color: #0b192c;
+  font-size: 24px;
+  font-weight: 750;
+}
+
+.statCard small {
+  color: #94a3b8;
+  font-size: 10px;
+}
+
+.panel {
+  overflow: hidden;
+  min-width: 0;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 13px;
+}
+
+.panelHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 21px 22px;
+  border-bottom: 1px solid #edf0f4;
+}
+
+.panelHeader h2 {
+  margin: 0 0 5px;
+  color: #0b192c;
+  font-size: 15px;
+  font-weight: 750;
+}
+
+.panelHeader p {
+  margin: 0;
+  color: #64748b;
+  font-size: 11px;
+}
+
+.count {
+  padding: 7px 10px;
+  border-radius: 7px;
+  background: #f1f5f9;
+  color: #475569;
+  font-size: 10px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 15px 21px;
+  border-bottom: 1px solid #edf0f4;
+}
+
+.searchBox {
+  width: min(100%, 370px);
+  height: 39px;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 0 12px;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  color: #94a3b8;
+}
+
+.searchBox:focus-within {
+  border-color: #e63946;
+  box-shadow: 0 0 0 3px rgba(230, 57, 70, 0.07);
+}
+
+.searchBox input {
+  width: 100%;
+  min-width: 0;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: #0b192c;
+  font-size: 11px;
+}
+
+.searchBox input::placeholder {
+  color: #94a3b8;
+}
+
+.tableWrap {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.table {
+  width: 100%;
+  min-width: 760px;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.table thead {
+  background: #f8fafc;
+}
+
+.table th {
+  padding: 14px 18px;
+  color: #64748b;
+  font-size: 10px;
+  font-weight: 750;
+  text-transform: uppercase;
+  letter-spacing: 0.35px;
+  white-space: nowrap;
+  border-bottom: 1px solid #e8edf3;
+}
+
+.table td {
+  padding: 15px 18px;
+  color: #475569;
+  font-size: 11px;
+  border-bottom: 1px solid #edf0f4;
+  vertical-align: middle;
+}
+
+.table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.table tbody tr:hover {
+  background: #fbfcfe;
+}
+
+.bloodGroup {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.bloodIcon {
+  width: 32px;
+  height: 32px;
+  display: grid;
+  place-items: center;
+  border-radius: 9px;
+  color: #e63946;
+  background: #fff1f2;
+}
+
+.bloodGroup strong {
+  color: #0b192c;
+  font-size: 12px;
+}
+
+.hospitalCell,
+.dateCell {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #64748b;
+}
+
+.hospitalCell svg {
+  color: #2563eb;
+  flex-shrink: 0;
+}
+
+.dateCell svg {
+  color: #94a3b8;
+  flex-shrink: 0;
+}
+
+.units {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 35px;
+  padding: 6px 9px;
+  border-radius: 6px;
+  background: #ecfdf5;
+  color: #059669;
+  font-size: 11px;
+  font-weight: 750;
+}
+
+.loader {
+  padding: 35px 20px;
+}
+
+@media screen and (max-width: 850px) {
+  .statsGrid {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+}
+
+@media screen and (max-width: 600px) {
+  .page {
+    gap: 15px;
+  }
+
+  .headerActions {
+    flex-wrap: wrap;
+  }
+
+  .panelHeader {
+    padding: 16px;
+  }
+
+  .toolbar {
+    padding: 13px;
+  }
+
+  .searchBox {
+    width: 100%;
+  }
+}

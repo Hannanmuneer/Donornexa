@@ -1,0 +1,5 @@
+import {Link,NavLink,Outlet} from "react-router-dom";
+import {Droplet,Menu,X} from "lucide-react";
+import {useState} from "react";
+import styles from "./PublicLayout.module.css";
+export default function PublicLayout(){const[open,setOpen]=useState(false);return <div className={styles.shell}><header className={styles.nav}><Link to="/" className={styles.brand}><span><Droplet size={22}/></span>DonorNexa</Link><button className={styles.menu} onClick={()=>setOpen(v=>!v)} aria-label="Toggle navigation">{open?<X/>:<Menu/>}</button><nav className={`${styles.links} ${open?styles.open:""}`}><NavLink to="/">Home</NavLink><NavLink to="/emergencies">Active Emergencies</NavLink><NavLink to="/about">About Us</NavLink><NavLink to="/contact">Contact</NavLink><Link className={styles.login} to="/login">Login</Link><Link className={styles.register} to="/register">Register</Link></nav></header><main><Outlet/></main><footer className={styles.footer}><div><b>DonorNexa</b><p>Connecting eligible donors with verified hospitals.</p></div><span>© {new Date().getFullYear()} DonorNexa. For coordination support only.</span></footer></div>}

@@ -1,0 +1,357 @@
+
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  min-width: 0;
+  color: #0b192c;
+}
+
+.overview {
+  display: flex;
+  align-items: center;
+  gap: 17px;
+  padding: 22px 24px;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 13px;
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.025);
+}
+
+.overviewIcon {
+  width: 49px;
+  height: 49px;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  color: #d97706;
+  background: #fffbeb;
+  border-radius: 12px;
+}
+
+.overviewContent {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+}
+
+.overviewContent > span {
+  color: #64748b;
+  font-size: 11px;
+  font-weight: 650;
+}
+
+.overviewContent strong {
+  color: #0b192c;
+  font-size: 22px;
+  font-weight: 750;
+}
+
+.overviewContent p {
+  margin: 0;
+  color: #94a3b8;
+  font-size: 11px;
+}
+
+.pendingCount {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  margin-left: auto;
+  padding: 9px 12px;
+  border: 1px solid #fde68a;
+  border-radius: 8px;
+  background: #fffbeb;
+  color: #b45309;
+  font-size: 11px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.contentPanel {
+  min-width: 0;
+  overflow: hidden;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+}
+
+.panelHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  padding: 22px 24px;
+  border-bottom: 1px solid #edf0f4;
+}
+
+.panelHeader h2 {
+  margin: 0 0 5px;
+  color: #0b192c;
+  font-size: 17px;
+  font-weight: 700;
+}
+
+.panelHeader p {
+  margin: 0;
+  color: #64748b;
+  font-size: 12px;
+}
+
+.recordCount {
+  flex-shrink: 0;
+  padding: 7px 11px;
+  border-radius: 7px;
+  background: #f1f5f9;
+  color: #475569;
+  font-size: 11px;
+  font-weight: 650;
+}
+
+.hospitalGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 17px;
+  padding: 22px;
+}
+
+.hospitalCard {
+  min-width: 0;
+  padding: 20px;
+  border: 1px solid #e8edf3;
+  border-radius: 12px;
+  background: #ffffff;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.hospitalCard:hover {
+  border-color: #cbd5e1;
+  box-shadow: 0 5px 18px rgba(15, 23, 42, 0.045);
+}
+
+.cardTop {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  padding-bottom: 18px;
+  border-bottom: 1px solid #edf0f4;
+}
+
+.hospitalIdentity {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+}
+
+.hospitalIcon {
+  width: 43px;
+  height: 43px;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  color: #2563eb;
+  background: #eff6ff;
+  border-radius: 10px;
+}
+
+.hospitalName {
+  min-width: 0;
+}
+
+.hospitalName h3 {
+  margin: 0 0 5px;
+  overflow-wrap: anywhere;
+  color: #0b192c;
+  font-size: 14px;
+  font-weight: 750;
+}
+
+.hospitalName span {
+  color: #94a3b8;
+  font-size: 10px;
+}
+
+.details {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 13px;
+  padding: 18px 0;
+}
+
+.detailRow {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  min-width: 0;
+}
+
+.detailIcon {
+  width: 31px;
+  height: 31px;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  color: #64748b;
+  background: #f1f5f9;
+  border-radius: 8px;
+}
+
+.detailRow > div:last-child {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  min-width: 0;
+}
+
+.detailRow span {
+  color: #94a3b8;
+  font-size: 10px;
+}
+
+.detailRow strong {
+  color: #334155;
+  font-size: 11px;
+  overflow-wrap: anywhere;
+}
+
+.viewButton {
+  width: 100%;
+  min-height: 39px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  background: #f8fafc;
+  color: #334155;
+  font-size: 11px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.viewButton:hover:not(:disabled) {
+  border-color: #cbd5e1;
+  background: #f1f5f9;
+}
+
+.viewButton:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.cardActions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.rejectButton,
+.approveButton {
+  min-height: 39px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  padding: 0 12px;
+  border-radius: 8px;
+  font-size: 11px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.rejectButton {
+  border: 1px solid #fecaca;
+  background: #fff1f2;
+  color: #dc2626;
+}
+
+.rejectButton:hover:not(:disabled) {
+  border-color: #dc2626;
+  background: #dc2626;
+  color: #ffffff;
+}
+
+.approveButton {
+  border: 1px solid #059669;
+  background: #059669;
+  color: #ffffff;
+}
+
+.approveButton:hover:not(:disabled) {
+  border-color: #047857;
+  background: #047857;
+}
+
+.rejectButton:disabled,
+.approveButton:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.loader,
+.empty {
+  padding: 35px 20px;
+}
+
+.spin {
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media screen and (max-width: 1000px) {
+  .hospitalGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media screen and (max-width: 650px) {
+  .page {
+    gap: 17px;
+  }
+
+  .overview {
+    flex-wrap: wrap;
+    padding: 17px;
+  }
+
+  .overviewContent strong {
+    font-size: 19px;
+  }
+
+  .pendingCount {
+    margin-left: 0;
+  }
+
+  .panelHeader {
+    padding: 17px;
+  }
+
+  .hospitalGrid {
+    padding: 13px;
+    gap: 12px;
+  }
+
+  .hospitalCard {
+    padding: 15px;
+  }
+
+  .cardTop {
+    flex-wrap: wrap;
+  }
+
+  .details {
+    grid-template-columns: 1fr;
+  }
+}

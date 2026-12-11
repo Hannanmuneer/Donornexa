@@ -1,0 +1,309 @@
+
+.page {
+  width: 100%;
+  min-width: 0;
+}
+
+.topAlert {
+  margin: 18px 0;
+}
+
+.formCard {
+  margin-top: 24px;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  box-shadow: 0 4px 18px rgba(15, 23, 42, 0.04);
+  overflow: hidden;
+}
+
+.formHeader {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 25px 28px;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.headerIcon {
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  color: #e63946;
+  background: #fff1f2;
+  border-radius: 12px;
+}
+
+.formHeader h2 {
+  margin: 0;
+  color: #0b192c;
+  font-size: 19px;
+  font-weight: 700;
+}
+
+.formHeader p {
+  margin: 6px 0 0;
+  color: #64748b;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.formBody {
+  padding: 28px;
+}
+
+.sectionHeading {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  margin-bottom: 20px;
+  color: #0b192c;
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.sectionHeading:not(:first-child) {
+  margin-top: 32px;
+}
+
+.sectionHeading span {
+  width: 29px;
+  height: 29px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #e63946;
+  background: #fff1f2;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.formGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 21px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  min-width: 0;
+}
+
+.field > span {
+  color: #334155;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.field > span b {
+  color: #e63946;
+}
+
+.field input,
+.field select,
+.field textarea {
+  width: 100%;
+  min-width: 0;
+  min-height: 45px;
+  padding: 11px 13px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  background: #ffffff;
+  color: #0b192c;
+  font-family: inherit;
+  font-size: 13px;
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.field input:focus,
+.field select:focus,
+.field textarea:focus {
+  border-color: #e63946;
+  box-shadow: 0 0 0 3px rgba(230, 57, 70, 0.09);
+}
+
+.field input::placeholder,
+.field textarea::placeholder {
+  color: #94a3b8;
+}
+
+.field textarea {
+  resize: vertical;
+  min-height: 110px;
+  line-height: 1.6;
+}
+
+.field small {
+  align-self: flex-end;
+  color: #94a3b8;
+  font-size: 11px;
+}
+
+.fullWidth {
+  grid-column: 1 / -1;
+}
+
+.inputWithIcon {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.inputWithIcon > svg {
+  position: absolute;
+  left: 13px;
+  color: #94a3b8;
+  pointer-events: none;
+  flex-shrink: 0;
+}
+
+.inputWithIcon input {
+  padding-left: 40px;
+}
+
+.formFooter {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  padding: 20px 28px;
+  background: #f8fafc;
+  border-top: 1px solid #e2e8f0;
+}
+
+.backButton,
+.submitButton,
+.primaryButton {
+  min-height: 43px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  padding: 0 18px;
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.backButton {
+  color: #475569;
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+}
+
+.backButton:hover {
+  background: #f1f5f9;
+}
+
+.submitButton,
+.primaryButton {
+  color: #ffffff;
+  background: #e63946;
+  border: none;
+}
+
+.submitButton:hover:not(:disabled),
+.primaryButton:hover {
+  background: #cf2937;
+}
+
+.submitButton:disabled {
+  background: #cbd5e1;
+  color: #64748b;
+  cursor: not-allowed;
+}
+
+/* Hospital profile / verification states */
+
+.statusCard {
+  max-width: 620px;
+  margin: 45px auto;
+  padding: 38px 30px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  box-shadow: 0 4px 18px rgba(15, 23, 42, 0.04);
+}
+
+.statusIcon {
+  width: 58px;
+  height: 58px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #e63946;
+  background: #fff1f2;
+  border-radius: 15px;
+  margin-bottom: 18px;
+}
+
+.statusCard h2 {
+  margin: 0;
+  color: #0b192c;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.statusCard p {
+  max-width: 450px;
+  margin: 12px 0 22px;
+  color: #64748b;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.statusCard p strong {
+  color: #0b192c;
+}
+
+@media (max-width: 700px) {
+  .formHeader,
+  .formBody {
+    padding: 20px;
+  }
+
+  .formGrid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .fullWidth {
+    grid-column: auto;
+  }
+
+  .formFooter {
+    padding: 17px 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .formFooter {
+    flex-direction: column-reverse;
+    align-items: stretch;
+  }
+
+  .backButton,
+  .submitButton {
+    width: 100%;
+  }
+
+  .statusCard {
+    margin: 25px auto;
+    padding: 28px 20px;
+  }
+}

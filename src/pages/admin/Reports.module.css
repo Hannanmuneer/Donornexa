@@ -1,0 +1,281 @@
+
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  min-width: 0;
+  color: #0b192c;
+}
+
+.overview {
+  display: flex;
+  align-items: center;
+  gap: 17px;
+  padding: 22px 24px;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 13px;
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.025);
+}
+
+.overviewIcon {
+  width: 49px;
+  height: 49px;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  color: #2563eb;
+  background: #eff6ff;
+  border-radius: 12px;
+}
+
+.overviewText {
+  flex: 1;
+  min-width: 0;
+}
+
+.overviewText strong {
+  display: block;
+  margin-bottom: 5px;
+  color: #0b192c;
+  font-size: 15px;
+  font-weight: 750;
+}
+
+.overviewText p {
+  margin: 0;
+  color: #64748b;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.formatBadge {
+  padding: 8px 11px;
+  border: 1px solid #bbf7d0;
+  border-radius: 7px;
+  background: #f0fdf4;
+  color: #15803d;
+  font-size: 10px;
+  font-weight: 750;
+  letter-spacing: 0.4px;
+  white-space: nowrap;
+}
+
+.reportSection {
+  min-width: 0;
+  padding: 22px;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+}
+
+.sectionHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 21px;
+}
+
+.sectionHeader h2 {
+  margin: 0 0 5px;
+  color: #0b192c;
+  font-size: 17px;
+  font-weight: 700;
+}
+
+.sectionHeader p {
+  margin: 0;
+  color: #64748b;
+  font-size: 12px;
+}
+
+.reportCount {
+  padding: 7px 11px;
+  border-radius: 7px;
+  background: #f1f5f9;
+  color: #475569;
+  font-size: 11px;
+  font-weight: 650;
+  white-space: nowrap;
+}
+
+.reportGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 17px;
+}
+
+.reportCard {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  padding: 19px;
+  border: 1px solid #e8edf3;
+  border-radius: 12px;
+  background: #ffffff;
+  transition: 0.2s ease;
+}
+
+.reportCard:hover {
+  border-color: #cbd5e1;
+  box-shadow: 0 5px 18px rgba(15, 23, 42, 0.045);
+  transform: translateY(-2px);
+}
+
+.cardTop {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 19px;
+}
+
+.reportIcon {
+  width: 45px;
+  height: 45px;
+  display: grid;
+  place-items: center;
+  border-radius: 11px;
+}
+
+.red {
+  color: #dc2626;
+  background: #fef2f2;
+}
+
+.green {
+  color: #059669;
+  background: #ecfdf5;
+}
+
+.blue {
+  color: #2563eb;
+  background: #eff6ff;
+}
+
+.purple {
+  color: #7c3aed;
+  background: #f5f3ff;
+}
+
+.amber {
+  color: #d97706;
+  background: #fffbeb;
+}
+
+.fileType {
+  padding: 5px 8px;
+  border-radius: 5px;
+  background: #f1f5f9;
+  color: #64748b;
+  font-size: 10px;
+  font-weight: 750;
+}
+
+.cardContent {
+  flex: 1;
+  min-height: 76px;
+}
+
+.cardContent h3 {
+  margin: 0 0 8px;
+  color: #0b192c;
+  font-size: 15px;
+  font-weight: 750;
+}
+
+.cardContent p {
+  margin: 0;
+  color: #64748b;
+  font-size: 11px;
+  line-height: 1.7;
+}
+
+.cardFooter {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding-top: 15px;
+  margin-top: 14px;
+  border-top: 1px solid #edf0f4;
+}
+
+.cardFooter > span {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: #94a3b8;
+  font-size: 10px;
+}
+
+.downloadButton {
+  width: 100%;
+  min-height: 39px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  border: 1px solid #e63946;
+  border-radius: 8px;
+  background: #e63946;
+  color: #ffffff;
+  font-size: 11px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.downloadButton:hover:not(:disabled) {
+  border-color: #c92f3b;
+  background: #c92f3b;
+}
+
+.downloadButton:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.spin {
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media screen and (max-width: 1050px) {
+  .reportGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media screen and (max-width: 650px) {
+  .page {
+    gap: 17px;
+  }
+
+  .overview {
+    flex-wrap: wrap;
+    padding: 17px;
+  }
+
+  .formatBadge {
+    margin-left: 66px;
+  }
+
+  .reportSection {
+    padding: 15px;
+  }
+
+  .reportGrid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .sectionHeader {
+    align-items: flex-start;
+  }
+}

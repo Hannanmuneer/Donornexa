@@ -1,0 +1,462 @@
+
+.page {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.refreshButton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 10px 15px;
+  border: 1px solid #e2e8f0;
+  border-radius: 9px;
+  background: #ffffff;
+  color: #0b192c;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.refreshButton:hover {
+  background: #f8fafc;
+  border-color: #cbd5e1;
+}
+
+.refreshButton:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.spin {
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Statistics */
+
+.statsGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 17px;
+}
+
+.statCard {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 21px;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+}
+
+.statIcon {
+  width: 47px;
+  height: 47px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  border-radius: 12px;
+}
+
+.redIcon {
+  color: #e63946;
+  background: #fff1f2;
+}
+
+.blueIcon {
+  color: #2563eb;
+  background: #eff6ff;
+}
+
+.goldIcon {
+  color: #b7791f;
+  background: #fffbeb;
+}
+
+.statCard span {
+  display: block;
+  color: #64748b;
+  font-size: 12px;
+  margin-bottom: 6px;
+}
+
+.statCard h3 {
+  color: #0b192c;
+  font-size: 25px;
+  font-weight: 750;
+  margin: 0;
+}
+
+/* Section headings */
+
+.sectionHeading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 17px;
+}
+
+.sectionHeading h2 {
+  color: #0b192c;
+  font-size: 18px;
+  font-weight: 700;
+  margin: 0 0 5px;
+}
+
+.sectionHeading p {
+  color: #64748b;
+  font-size: 13px;
+  margin: 0;
+}
+
+.trophyIcon {
+  color: #d69e2e;
+}
+
+/* Badges */
+
+.badgeSection,
+.historySection {
+  min-width: 0;
+}
+
+.badgeGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.badgeCard {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  padding: 17px;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  min-width: 0;
+}
+
+.badgeEarned {
+  border-color: #bbf7d0;
+  background: #f0fdf4;
+}
+
+.badgeLocked {
+  background: #ffffff;
+}
+
+.badgeIcon {
+  width: 43px;
+  height: 43px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  border-radius: 11px;
+}
+
+.badgeEarned .badgeIcon {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+.badgeLocked .badgeIcon {
+  background: #f1f5f9;
+  color: #94a3b8;
+}
+
+.badgeInfo {
+  flex: 1;
+  min-width: 0;
+}
+
+.badgeInfo h3 {
+  color: #0b192c;
+  font-size: 13px;
+  font-weight: 700;
+  margin: 0 0 5px;
+}
+
+.badgeInfo p {
+  color: #64748b;
+  font-size: 11px;
+  margin: 0;
+}
+
+.badgeStatus {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  color: #15803d;
+  font-size: 11px;
+  font-weight: 650;
+  white-space: nowrap;
+}
+
+.badgeLocked .badgeStatus {
+  color: #94a3b8;
+}
+
+.noBadges {
+  color: #64748b;
+  font-size: 13px;
+}
+
+/* History */
+
+.recordCount {
+  padding: 7px 11px;
+  border-radius: 20px;
+  background: #f1f5f9;
+  color: #475569;
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.searchBox {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 0 14px;
+  height: 45px;
+  max-width: 440px;
+  margin-bottom: 17px;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 9px;
+  color: #94a3b8;
+}
+
+.searchBox:focus-within {
+  border-color: #0b192c;
+  box-shadow: 0 0 0 3px rgba(11, 25, 44, 0.06);
+}
+
+.searchBox input {
+  width: 100%;
+  height: 100%;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: #0b192c;
+  font-family: inherit;
+  font-size: 13px;
+}
+
+.searchBox input::placeholder {
+  color: #94a3b8;
+}
+
+.historyList {
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+}
+
+.donationCard {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 19px;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 13px;
+  transition: box-shadow 0.2s ease;
+}
+
+.donationCard:hover {
+  box-shadow: 0 5px 17px rgba(11, 25, 44, 0.06);
+}
+
+.donationMain {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  min-width: 0;
+}
+
+.donationIcon {
+  width: 46px;
+  height: 46px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  background: #fff1f2;
+  color: #e63946;
+  border-radius: 12px;
+}
+
+.donationDetails {
+  min-width: 0;
+}
+
+.donationTitle {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 9px;
+  margin-bottom: 9px;
+}
+
+.donationTitle h3 {
+  color: #0b192c;
+  font-size: 14px;
+  font-weight: 700;
+  margin: 0;
+}
+
+.completedBadge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px 7px;
+  border-radius: 20px;
+  background: #ecfdf5;
+  color: #059669;
+  font-size: 10px;
+  font-weight: 650;
+}
+
+.metaInfo {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 13px;
+}
+
+.metaInfo span {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  color: #64748b;
+  font-size: 11px;
+}
+
+.metaInfo svg {
+  color: #94a3b8;
+  flex-shrink: 0;
+}
+
+.donationSide {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  flex-shrink: 0;
+}
+
+.donationSide span {
+  color: #64748b;
+  font-size: 11px;
+  margin-bottom: 4px;
+}
+
+.donationSide strong {
+  color: #0b192c;
+  font-size: 23px;
+  font-weight: 750;
+}
+
+.donationSide small {
+  color: #94a3b8;
+  font-size: 10px;
+  margin-top: 3px;
+}
+
+.emptyWrapper {
+  padding: 15px;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 13px;
+}
+
+/* Responsive */
+
+@media screen and (max-width: 850px) {
+  .statsGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .badgeGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media screen and (max-width: 600px) {
+  .statsGrid {
+    gap: 10px;
+  }
+
+  .statCard {
+    padding: 14px;
+    gap: 10px;
+  }
+
+  .statIcon {
+    width: 38px;
+    height: 38px;
+  }
+
+  .statCard h3 {
+    font-size: 21px;
+  }
+
+  .donationCard {
+    align-items: flex-start;
+    padding: 15px;
+  }
+
+  .donationMain {
+    gap: 10px;
+  }
+
+  .donationIcon {
+    width: 38px;
+    height: 38px;
+  }
+
+  .donationSide strong {
+    font-size: 20px;
+  }
+
+  .metaInfo {
+    gap: 8px;
+  }
+
+  .sectionHeading h2 {
+    font-size: 16px;
+  }
+}
+
+@media screen and (max-width: 420px) {
+  .donationCard {
+    flex-direction: column;
+  }
+
+  .donationSide {
+    width: 100%;
+    align-items: flex-start;
+    padding-top: 12px;
+    border-top: 1px solid #f1f5f9;
+  }
+
+  .badgeCard {
+    padding: 13px;
+  }
+}

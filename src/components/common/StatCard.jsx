@@ -1,0 +1,1 @@
+export default function StatCard({label,value,icon:Icon,detail}){return <article className="statCard"><div className="statIcon">{Icon&&<Icon size={20}/>}</div><p>{label}</p><strong>{value??"—"}</strong>{detail&&<small>{detail}</small>}</article>}

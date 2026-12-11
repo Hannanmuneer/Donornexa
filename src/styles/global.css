@@ -1,0 +1,5 @@
+@import "./components.css";
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+:root{font-family:Inter,Arial,sans-serif;color:#0B192C;background:#F8FAFC;font-synthesis:none;text-rendering:optimizeLegibility;-webkit-font-smoothing:antialiased;--navy:#0B192C;--red:#E63946;--white:#fff;--canvas:#F8FAFC;--muted:#64748B;--border:#E2E8F0;--green:#10B981;--amber:#F59E0B}
+*{box-sizing:border-box;margin:0;padding:0}html{min-width:320px;scroll-behavior:smooth}body{min-width:320px;min-height:100vh;background:var(--canvas)}button,input,textarea,select{font:inherit}button{cursor:pointer}a{color:inherit;text-decoration:none}img{display:block;max-width:100%}#root{min-height:100vh}
+

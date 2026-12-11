@@ -1,0 +1,675 @@
+
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: 23px;
+  width: 100%;
+  min-width: 0;
+  color: #0b192c;
+}
+
+.welcomeCard {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 27px 30px;
+  color: #ffffff;
+  background: linear-gradient(115deg, #0b192c 0%, #172c46 100%);
+  border-radius: 15px;
+}
+
+.welcomeLabel {
+  display: block;
+  margin-bottom: 9px;
+  color: #fca5a5;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.3px;
+}
+
+.welcomeCard h2 {
+  margin: 0 0 8px;
+  color: #ffffff;
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.welcomeCard p {
+  margin: 0;
+  color: #cbd5e1;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.bloodGroupBadge {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 105px;
+  height: 105px;
+  flex-shrink: 0;
+  color: #ffffff;
+  background: rgba(255, 255, 255, 0.09);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-radius: 14px;
+}
+
+.bloodGroupBadge svg {
+  color: #fb7185;
+}
+
+.bloodGroupBadge span {
+  margin-top: 3px;
+  font-size: 25px;
+  font-weight: 800;
+}
+
+.bloodGroupBadge small {
+  color: #cbd5e1;
+  font-size: 10px;
+}
+
+.statsGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 17px;
+}
+
+.statCard {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  min-width: 0;
+  padding: 21px;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 13px;
+  box-shadow: 0 3px 12px rgba(15, 23, 42, 0.035);
+}
+
+.statIcon {
+  display: grid;
+  place-items: center;
+  width: 47px;
+  height: 47px;
+  flex-shrink: 0;
+  border-radius: 12px;
+}
+
+.bloodIcon {
+  color: #e63946;
+  background: #fff0f1;
+}
+
+.availabilityIcon {
+  color: #059669;
+  background: #ecfdf5;
+}
+
+.matchIcon {
+  color: #2563eb;
+  background: #eff6ff;
+}
+
+.statCard span {
+  display: block;
+  margin-bottom: 5px;
+  color: #64748b;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.statCard strong {
+  display: block;
+  color: #0b192c;
+  font-size: 21px;
+  font-weight: 700;
+}
+
+.statCard .activeText {
+  color: #059669;
+  font-size: 16px;
+}
+
+.statCard .inactiveText {
+  color: #64748b;
+  font-size: 16px;
+}
+
+.contentGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.panel {
+  min-width: 0;
+  padding: 23px;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  box-shadow: 0 3px 12px rgba(15, 23, 42, 0.035);
+}
+
+.panelHeader {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 22px;
+}
+
+.panelTitle {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  min-width: 0;
+}
+
+.headingIcon {
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  flex-shrink: 0;
+  color: #e63946;
+  background: #fff0f1;
+  border-radius: 10px;
+}
+
+.panelTitle h2,
+.sectionHeader h2 {
+  margin: 0 0 5px;
+  color: #0b192c;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.panelTitle p,
+.sectionHeader p {
+  margin: 0;
+  color: #64748b;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.eligibilityContent {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.eligibilityStatus {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 15px;
+  border-radius: 10px;
+}
+
+.eligibilityStatus svg {
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+
+.eligible {
+  color: #047857;
+  background: #ecfdf5;
+  border: 1px solid #a7f3d0;
+}
+
+.review {
+  color: #b45309;
+  background: #fffbeb;
+  border: 1px solid #fde68a;
+}
+
+.eligibilityStatus strong {
+  display: block;
+  margin-bottom: 5px;
+  font-size: 13px;
+}
+
+.eligibilityStatus p {
+  margin: 0;
+  color: #64748b;
+  font-size: 12px;
+  line-height: 1.65;
+}
+
+.eligibleDate {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  padding: 12px 14px;
+  color: #475569;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 9px;
+}
+
+.eligibleDate svg {
+  color: #64748b;
+  flex-shrink: 0;
+}
+
+.eligibleDate span {
+  display: block;
+  margin-bottom: 4px;
+  color: #64748b;
+  font-size: 11px;
+}
+
+.eligibleDate strong {
+  color: #0b192c;
+  font-size: 13px;
+}
+
+.profileDetails {
+  display: flex;
+  flex-direction: column;
+}
+
+.detailRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 15px 0;
+  border-bottom: 1px solid #f1f5f9;
+}
+
+.detailRow:first-child {
+  padding-top: 2px;
+}
+
+.detailRow:last-child {
+  border-bottom: none;
+}
+
+.detailRow span {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #64748b;
+  font-size: 12px;
+}
+
+.detailRow span svg {
+  color: #94a3b8;
+}
+
+.detailRow strong {
+  color: #0b192c;
+  font-size: 12px;
+  font-weight: 600;
+  text-align: right;
+}
+
+.panelFooter {
+  display: flex;
+  justify-content: flex-start;
+  margin-top: 20px;
+  padding-top: 16px;
+  border-top: 1px solid #f1f5f9;
+}
+
+.secondaryButton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 38px;
+  padding: 0 13px;
+  color: #334155;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: 0.2s ease;
+}
+
+.secondaryButton:hover {
+  color: #e63946;
+  border-color: #e63946;
+}
+
+.textLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  flex-shrink: 0;
+  color: #e63946;
+  font-size: 12px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.textLink:hover {
+  color: #be2634;
+}
+
+.sectionHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 19px;
+}
+
+.matchList {
+  display: flex;
+  flex-direction: column;
+}
+
+.matchItem {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 16px 0;
+  border-bottom: 1px solid #f1f5f9;
+}
+
+.matchItem:first-child {
+  padding-top: 2px;
+}
+
+.matchItem:last-child {
+  padding-bottom: 2px;
+  border-bottom: none;
+}
+
+.matchBloodGroup {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  min-width: 65px;
+  min-height: 42px;
+  padding: 0 8px;
+  color: #e63946;
+  background: #fff0f1;
+  border-radius: 9px;
+}
+
+.matchBloodGroup strong {
+  font-size: 14px;
+}
+
+.matchDetails {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 5px;
+  min-width: 0;
+}
+
+.matchDetails strong {
+  overflow: hidden;
+  color: #0b192c;
+  font-size: 12px;
+  font-weight: 600;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.matchDetails span {
+  color: #64748b;
+  font-size: 11px;
+  text-transform: capitalize;
+}
+
+.emptyState {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 30px 15px;
+  text-align: center;
+}
+
+.emptyIcon {
+  display: grid;
+  place-items: center;
+  width: 49px;
+  height: 49px;
+  margin-bottom: 12px;
+  color: #94a3b8;
+  background: #f1f5f9;
+  border-radius: 13px;
+}
+
+.emptyState h3 {
+  margin: 0 0 6px;
+  color: #0b192c;
+  font-size: 14px;
+}
+
+.emptyState p {
+  max-width: 360px;
+  margin: 0;
+  color: #64748b;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.quickLinks {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 15px;
+}
+
+.quickLink {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+  padding: 17px;
+  color: inherit;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  text-decoration: none;
+  transition: 0.2s ease;
+}
+
+.quickLink:hover {
+  border-color: #cbd5e1;
+  box-shadow: 0 5px 16px rgba(15, 23, 42, 0.06);
+  transform: translateY(-2px);
+}
+
+.quickIcon {
+  display: grid;
+  place-items: center;
+  width: 41px;
+  height: 41px;
+  flex-shrink: 0;
+  border-radius: 10px;
+}
+
+.quickRed {
+  color: #e63946;
+  background: #fff0f1;
+}
+
+.quickBlue {
+  color: #2563eb;
+  background: #eff6ff;
+}
+
+.quickGreen {
+  color: #059669;
+  background: #ecfdf5;
+}
+
+.quickLink div:nth-child(2) {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 5px;
+  min-width: 0;
+}
+
+.quickLink strong {
+  color: #0b192c;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.quickLink span {
+  overflow: hidden;
+  color: #64748b;
+  font-size: 10px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.quickLink > svg {
+  flex-shrink: 0;
+  color: #94a3b8;
+}
+
+.onboardingCard {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+  padding: 30px;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  box-shadow: 0 3px 12px rgba(15, 23, 42, 0.035);
+}
+
+.onboardingIcon {
+  display: grid;
+  place-items: center;
+  width: 54px;
+  height: 54px;
+  flex-shrink: 0;
+  color: #e63946;
+  background: #fff0f1;
+  border-radius: 13px;
+}
+
+.onboardingContent h2 {
+  margin: 0 0 8px;
+  color: #0b192c;
+  font-size: 19px;
+}
+
+.onboardingContent p {
+  margin: 0 0 18px;
+  color: #64748b;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.primaryButton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 41px;
+  padding: 0 16px;
+  color: #ffffff;
+  background: #e63946;
+  border: 1px solid #e63946;
+  border-radius: 9px;
+  font-size: 12px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: 0.2s ease;
+}
+
+.primaryButton:hover {
+  background: #c92f3b;
+  border-color: #c92f3b;
+}
+
+@media screen and (max-width: 1000px) {
+  .contentGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .quickLinks {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media screen and (max-width: 700px) {
+  .statsGrid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .welcomeCard {
+    padding: 22px;
+  }
+
+  .welcomeCard h2 {
+    font-size: 20px;
+  }
+
+  .bloodGroupBadge {
+    width: 85px;
+    height: 85px;
+  }
+
+  .panel {
+    padding: 18px;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .page {
+    gap: 17px;
+  }
+
+  .welcomeCard {
+    align-items: flex-start;
+    padding: 19px;
+  }
+
+  .welcomeCard p {
+    font-size: 12px;
+  }
+
+  .bloodGroupBadge {
+    width: 70px;
+    height: 70px;
+  }
+
+  .bloodGroupBadge span {
+    font-size: 19px;
+  }
+
+  .bloodGroupBadge small {
+    font-size: 9px;
+  }
+
+  .panelHeader {
+    flex-wrap: wrap;
+  }
+
+  .matchItem {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .matchItem > :last-child {
+    margin-left: auto;
+  }
+
+  .onboardingCard {
+    flex-direction: column;
+    padding: 22px;
+  }
+
+  .sectionHeader {
+    align-items: flex-start;
+  }
+}

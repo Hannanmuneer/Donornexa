@@ -1,0 +1,268 @@
+
+.page {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.card {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  padding: 28px;
+  box-shadow: 0 3px 12px rgba(11, 25, 44, 0.035);
+}
+
+.cardHeader {
+  display: flex;
+  align-items: flex-start;
+  gap: 17px;
+}
+
+.statusIcon {
+  width: 54px;
+  height: 54px;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.activeIcon {
+  background: #ecfdf5;
+  color: #059669;
+}
+
+.inactiveIcon {
+  background: #fff1f2;
+  color: #e63946;
+}
+
+.statusInfo {
+  flex: 1;
+  min-width: 0;
+}
+
+.eyebrow {
+  display: block;
+  color: #64748b;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  margin-bottom: 7px;
+}
+
+.statusInfo h2 {
+  color: #0b192c;
+  font-size: 23px;
+  font-weight: 700;
+  margin: 0 0 7px;
+}
+
+.statusInfo p {
+  color: #64748b;
+  font-size: 14px;
+  line-height: 1.7;
+  margin: 0;
+}
+
+.statusBadge {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 7px 12px;
+  border-radius: 30px;
+  font-size: 12px;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.statusBadge span {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: currentColor;
+}
+
+.availableBadge {
+  color: #059669;
+  background: #ecfdf5;
+}
+
+.unavailableBadge {
+  color: #e63946;
+  background: #fff1f2;
+}
+
+.divider {
+  height: 1px;
+  background: #e2e8f0;
+  margin: 25px 0;
+}
+
+.controlRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.controlText h3 {
+  color: #0b192c;
+  font-size: 15px;
+  font-weight: 700;
+  margin: 0 0 6px;
+}
+
+.controlText p {
+  color: #64748b;
+  font-size: 13px;
+  line-height: 1.6;
+  margin: 0;
+}
+
+.toggle {
+  width: 58px;
+  height: 32px;
+  border: none;
+  border-radius: 30px;
+  padding: 4px;
+  background: #cbd5e1;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+  transition: background 0.25s ease;
+}
+
+.toggleOn {
+  background: #10b981;
+  justify-content: flex-end;
+}
+
+.toggle:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+.toggleKnob {
+  width: 24px;
+  height: 24px;
+  background: #ffffff;
+  border-radius: 50%;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.16);
+  transition: transform 0.25s ease;
+}
+
+.savingMessage {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #64748b;
+  font-size: 12px;
+  margin-top: 20px;
+}
+
+.spin {
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.infoGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.infoCard {
+  display: flex;
+  align-items: flex-start;
+  gap: 13px;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  padding: 20px;
+}
+
+.infoIcon {
+  width: 39px;
+  height: 39px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  border-radius: 11px;
+  background: #f1f5f9;
+  color: #0b192c;
+}
+
+.infoCard h3 {
+  color: #0b192c;
+  font-size: 14px;
+  font-weight: 700;
+  margin: 1px 0 6px;
+}
+
+.infoCard p {
+  color: #64748b;
+  font-size: 12px;
+  line-height: 1.7;
+  margin: 0;
+}
+
+.footerNote {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: #64748b;
+  font-size: 13px;
+  padding: 0 3px;
+}
+
+.footerNote svg {
+  color: #10b981;
+  flex-shrink: 0;
+}
+
+@media screen and (max-width: 700px) {
+  .card {
+    padding: 21px;
+  }
+
+  .cardHeader {
+    flex-wrap: wrap;
+  }
+
+  .statusBadge {
+    margin-left: 70px;
+  }
+
+  .infoGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media screen and (max-width: 420px) {
+  .card {
+    padding: 17px;
+  }
+
+  .statusInfo h2 {
+    font-size: 20px;
+  }
+
+  .statusInfo p {
+    font-size: 13px;
+  }
+
+  .controlRow {
+    gap: 12px;
+  }
+}

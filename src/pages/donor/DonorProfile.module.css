@@ -1,0 +1,402 @@
+
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+  width: 100%;
+  min-width: 0;
+  color: #0b192c;
+}
+
+.photoCard,
+.formCard,
+.eligibilityCard {
+  padding: 24px;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  box-shadow: 0 3px 12px rgba(15, 23, 42, 0.035);
+}
+
+.photoCard {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.photoDetails {
+  display: flex;
+  align-items: center;
+  gap: 17px;
+  min-width: 0;
+}
+
+.photoPreview {
+  display: grid;
+  place-items: center;
+  width: 76px;
+  height: 76px;
+  flex-shrink: 0;
+  overflow: hidden;
+  color: #94a3b8;
+  background: #f1f5f9;
+  border: 1px solid #e2e8f0;
+  border-radius: 50%;
+}
+
+.photoPreview img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.photoText h2 {
+  margin: 0 0 6px;
+  color: #0b192c;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.photoText p {
+  margin: 0 0 6px;
+  color: #64748b;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.photoText span {
+  color: #94a3b8;
+  font-size: 11px;
+}
+
+.photoForm {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  gap: 9px;
+}
+
+.fileButton,
+.uploadButton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 39px;
+  padding: 0 13px;
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.fileButton {
+  color: #334155;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+}
+
+.fileButton:hover {
+  color: #e63946;
+  border-color: #e63946;
+}
+
+.fileButton input {
+  display: none;
+}
+
+.uploadButton {
+  color: #ffffff;
+  background: #0b192c;
+  border: 1px solid #0b192c;
+}
+
+.uploadButton:hover:not(:disabled) {
+  background: #e63946;
+  border-color: #e63946;
+}
+
+.uploadButton:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.selectedFile {
+  max-width: 150px;
+  overflow: hidden;
+  color: #64748b;
+  font-size: 11px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.sectionHeader {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 23px;
+}
+
+.sectionIcon,
+.eligibilityIcon {
+  display: grid;
+  place-items: center;
+  width: 43px;
+  height: 43px;
+  flex-shrink: 0;
+  color: #e63946;
+  background: #fff0f1;
+  border-radius: 11px;
+}
+
+.sectionHeader h2 {
+  margin: 0 0 5px;
+  color: #0b192c;
+  font-size: 17px;
+  font-weight: 700;
+}
+
+.sectionHeader p {
+  margin: 0;
+  color: #64748b;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.formGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 21px 20px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  min-width: 0;
+}
+
+.field > span {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  color: #334155;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.field > span svg {
+  color: #94a3b8;
+}
+
+.field input,
+.field select {
+  width: 100%;
+  min-width: 0;
+  height: 44px;
+  padding: 0 12px;
+  color: #0b192c;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  outline: none;
+  font-family: inherit;
+  font-size: 13px;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.field input::placeholder {
+  color: #94a3b8;
+}
+
+.field input:focus,
+.field select:focus {
+  border-color: #e63946;
+  box-shadow: 0 0 0 3px rgba(230, 57, 70, 0.08);
+}
+
+.cityInfo {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 19px;
+  color: #64748b;
+  font-size: 12px;
+}
+
+.cityInfo svg {
+  color: #e63946;
+}
+
+.cityInfo strong {
+  color: #334155;
+}
+
+.formFooter {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 25px;
+  padding-top: 19px;
+  border-top: 1px solid #f1f5f9;
+}
+
+.saveButton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  min-height: 43px;
+  padding: 0 19px;
+  color: #ffffff;
+  background: #e63946;
+  border: 1px solid #e63946;
+  border-radius: 9px;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.saveButton:hover:not(:disabled) {
+  background: #c92f3b;
+  border-color: #c92f3b;
+}
+
+.saveButton:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.eligibilityCard .sectionHeader {
+  margin-bottom: 18px;
+}
+
+.eligibilityIcon {
+  color: #059669;
+  background: #ecfdf5;
+}
+
+.eligibilityStatus {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 16px;
+  border-radius: 10px;
+}
+
+.eligibilityStatus > svg {
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+
+.eligibilityStatus strong {
+  display: block;
+  margin-bottom: 5px;
+  font-size: 13px;
+}
+
+.eligibilityStatus p {
+  margin: 0;
+  color: #64748b;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.eligible {
+  color: #047857;
+  background: #ecfdf5;
+  border: 1px solid #a7f3d0;
+}
+
+.review {
+  color: #b45309;
+  background: #fffbeb;
+  border: 1px solid #fde68a;
+}
+
+.eligibleDate {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 14px;
+  padding: 13px 15px;
+  color: #64748b;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 9px;
+  font-size: 12px;
+}
+
+.eligibleDate svg {
+  color: #64748b;
+}
+
+.eligibleDate strong {
+  color: #0b192c;
+  font-size: 12px;
+}
+
+@media screen and (max-width: 768px) {
+  .photoCard {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .photoForm {
+    justify-content: flex-start;
+    width: 100%;
+  }
+
+  .formGrid {
+    gap: 18px 14px;
+  }
+}
+
+@media screen and (max-width: 540px) {
+  .page {
+    gap: 17px;
+  }
+
+  .photoCard,
+  .formCard,
+  .eligibilityCard {
+    padding: 18px;
+  }
+
+  .photoDetails {
+    align-items: flex-start;
+  }
+
+  .photoPreview {
+    width: 62px;
+    height: 62px;
+  }
+
+  .formGrid {
+    grid-template-columns: 1fr;
+    gap: 17px;
+  }
+
+  .formFooter {
+    justify-content: stretch;
+  }
+
+  .saveButton {
+    width: 100%;
+  }
+
+  .photoForm {
+    align-items: stretch;
+  }
+
+  .fileButton,
+  .uploadButton {
+    flex: 1;
+  }
+}
