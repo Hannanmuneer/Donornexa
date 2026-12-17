@@ -8,12 +8,7 @@ React + Vite frontend for the DonorNexa Express/MongoDB backend.
 - DonorNexa backend running at `http://localhost:5000`
 - Backend CORS allowlist must include `http://localhost:5173`
 
-## Setup (Windows PowerShell)
-```powershell
-cd "D:\MUET\7th Semester\WE\DonorNexa\Frontend"
-Copy-Item .env.example .env -ErrorAction SilentlyContinue
-npm.cmd install
-npm.cmd run dev
+
 ```
 Open `http://localhost:5173`.
 
